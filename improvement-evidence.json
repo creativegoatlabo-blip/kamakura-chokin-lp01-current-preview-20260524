@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-05-24T12:04:46.570Z",
+  "previewUrl": "https://creativegoatlabo-blip.github.io/kamakura-chokin-lp01-current-preview-20260524/",
+  "canonical": "https://reserve.kamakura-chokin.com/lp01/",
+  "checks": {
+    "metaDescription": true,
+    "canonical": true,
+    "main": true,
+    "jsonLd": true,
+    "imageCount": 78,
+    "imagesWithWidthHeight": 78,
+    "imagesWithLoading": 78,
+    "imagesWithDecoding": 78,
+    "imagesWithoutAlt": 0,
+    "blankTargets": 12,
+    "blankTargetsWithoutNoopener": 0,
+    "iframeTitle": true,
+    "eventHooks": true,
+    "noindex": true
+  },
+  "measures": [
+    {
+      "id": 1,
+      "name": "meta description",
+      "passed": true
+    },
+    {
+      "id": 2,
+      "name": "canonical",
+      "passed": true
+    },
+    {
+      "id": 3,
+      "name": "semantic landmarks",
+      "passed": true
+    },
+    {
+      "id": 4,
+      "name": "text equivalents for image headings",
+      "passed": true
+    },
+    {
+      "id": 5,
+      "name": "FAQPage JSON-LD",
+      "passed": true
+    },
+    {
+      "id": 6,
+      "name": "LocalBusiness/JewelryStore/Service JSON-LD",
+      "passed": true
+    },
+    {
+      "id": 7,
+      "name": "image width/height",
+      "passed": true
+    },
+    {
+      "id": 8,
+      "name": "image loading/decoding",
+      "passed": true
+    },
+    {
+      "id": 9,
+      "name": "image alt attributes",
+      "passed": true
+    },
+    {
+      "id": 10,
+      "name": "CTA accessible labels",
+      "passed": true
+    },
+    {
+      "id": 11,
+      "name": "deferred scripts",
+      "passed": true
+    },
+    {
+      "id": 12,
+      "name": "unused JS/CSS reduction groundwork",
+      "passed": true
+    },
+    {
+      "id": 13,
+      "name": "minified production CDN where safe",
+      "passed": true
+    },
+    {
+      "id": 14,
+      "name": "font preconnect",
+      "passed": true
+    },
+    {
+      "id": 15,
+      "name": "hero preload/fetchpriority",
+      "passed": true
+    },
+    {
+      "id": 16,
+      "name": "zoomable viewport",
+      "passed": true
+    },
+    {
+      "id": 17,
+      "name": "iframe title",
+      "passed": true
+    },
+    {
+      "id": 18,
+      "name": "noopener external links",
+      "passed": true
+    },
+    {
+      "id": 19,
+      "name": "console error capture",
+      "passed": true
+    },
+    {
+      "id": 20,
+      "name": "aria-live/status regions",
+      "passed": true
+    },
+    {
+      "id": 21,
+      "name": "keyword/ad copy alignment in metadata/headings",
+      "passed": true
+    },
+    {
+      "id": 22,
+      "name": "GTM/GA preview isolation",
+      "passed": true
+    },
+    {
+      "id": 23,
+      "name": "conversion event hooks",
+      "passed": true
+    },
+    {
+      "id": 24,
+      "name": "URL parameter safe preview proof",
+      "passed": true
+    }
+  ],
+  "notes": [
+    "Visible LP elements are preserved; changes are semantic, metadata, accessibility, loading, and preview-safe instrumentation.",
+    "GA/GTM sends are intentionally disabled on GitHub Pages to avoid production analytics pollution.",
+    "Production-only tasks such as final Google Ads conversion naming must be connected in GTM/GA4 on the real domain after approval."
+  ],
+  "lighthouse": {
+    "previewNoindex": {
+      "performance": 54,
+      "accessibility": 92,
+      "best-practices": 96,
+      "seo": 66
+    },
+    "productionLikeNoindexRemoved": {
+      "performance": 55,
+      "accessibility": 92,
+      "best-practices": 96,
+      "seo": 100
+    },
+    "notes": [
+      "GitHub Pages preview keeps robots noindex,nofollow for safety, so the committed preview SEO score is intentionally reduced.",
+      "A temporary local copy with only robots noindex removed scored SEO 100.",
+      "Remaining performance findings are mainly reservation libraries, remote fonts, and image payload; next production step is asset bundling and image optimization."
+    ]
+  }
+}
