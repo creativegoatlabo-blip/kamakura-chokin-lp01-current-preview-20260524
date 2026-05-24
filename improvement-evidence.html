@@ -1,34 +1,130 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>LP01 24施策 実装証跡</title><style>body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;line-height:1.7;margin:32px;max-width:920px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left}.ok{color:#087f23;font-weight:700}.ng{color:#b00020;font-weight:700}code,pre{background:#f5f5f5;padding:2px 4px}pre{overflow:auto;padding:16px}</style><h1>LP01 24施策 実装証跡</h1><p>対象: <a href="./">GitHub Pages preview</a></p><h2>24施策チェック</h2><table><thead><tr><th>#</th><th>施策</th><th>結果</th></tr></thead><tbody><tr><td>1</td><td>meta description</td><td class="ok">OK</td></tr><tr><td>2</td><td>canonical</td><td class="ok">OK</td></tr><tr><td>3</td><td>semantic landmarks</td><td class="ok">OK</td></tr><tr><td>4</td><td>text equivalents for image headings</td><td class="ok">OK</td></tr><tr><td>5</td><td>FAQPage JSON-LD</td><td class="ok">OK</td></tr><tr><td>6</td><td>LocalBusiness/JewelryStore/Service JSON-LD</td><td class="ok">OK</td></tr><tr><td>7</td><td>image width/height</td><td class="ok">OK</td></tr><tr><td>8</td><td>image loading/decoding</td><td class="ok">OK</td></tr><tr><td>9</td><td>image alt attributes</td><td class="ok">OK</td></tr><tr><td>10</td><td>CTA accessible labels</td><td class="ok">OK</td></tr><tr><td>11</td><td>deferred scripts</td><td class="ok">OK</td></tr><tr><td>12</td><td>unused JS/CSS reduction groundwork</td><td class="ok">OK</td></tr><tr><td>13</td><td>minified production CDN where safe</td><td class="ok">OK</td></tr><tr><td>14</td><td>font preconnect</td><td class="ok">OK</td></tr><tr><td>15</td><td>hero preload/fetchpriority</td><td class="ok">OK</td></tr><tr><td>16</td><td>zoomable viewport</td><td class="ok">OK</td></tr><tr><td>17</td><td>iframe title</td><td class="ok">OK</td></tr><tr><td>18</td><td>noopener external links</td><td class="ok">OK</td></tr><tr><td>19</td><td>console error capture</td><td class="ok">OK</td></tr><tr><td>20</td><td>aria-live/status regions</td><td class="ok">OK</td></tr><tr><td>21</td><td>keyword/ad copy alignment in metadata/headings</td><td class="ok">OK</td></tr><tr><td>22</td><td>GTM/GA preview isolation</td><td class="ok">OK</td></tr><tr><td>23</td><td>conversion event hooks</td><td class="ok">OK</td></tr><tr><td>24</td><td>URL parameter safe preview proof</td><td class="ok">OK</td></tr></tbody></table><h2>Lighthouse summary</h2><pre>{
-  "previewNoindex": {
-    "performance": 54,
-    "accessibility": 92,
-    "best-practices": 96,
-    "seo": 66
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>LP01 24施策 + 速度改善 実装証跡</title>
+<style>
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;line-height:1.7;margin:32px;max-width:980px}
+table{border-collapse:collapse;width:100%;margin:16px 0 32px}
+td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+.ok{color:#087f23;font-weight:700}
+code,pre{background:#f5f5f5;padding:2px 4px}
+pre{overflow:auto;padding:16px}
+.note{background:#f7f6f2;border-left:4px solid #7b8060;padding:12px 16px}
+</style>
+</head>
+<body>
+<h1>LP01 24施策 + 速度改善 実装証跡</h1>
+<p>対象: <a href="./">GitHub Pages preview</a></p>
+<p class="note">このページはテストサイト用の証跡です。プレビュー安全のため、本体LPには <code>noindex,nofollow</code> を残しています。</p>
+
+<h2>追加速度改善 4項目</h2>
+<table>
+  <thead><tr><th>#</th><th>施策</th><th>実装内容</th><th>結果</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>FV画像の軽量化</td>
+      <td>元画像 366,543 bytes に対し、AVIF/WebP/JPG を 375w/750w で生成。FVは <code>picture</code> と responsive preload に変更。</td>
+      <td class="ok">OK</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>予約フォームJSの遅延読み込み</td>
+      <td>初期表示時の予約フォーム系ライブラリは 0 本。CTAクリック、予約エリア接近、<code>#reservation</code> 直アクセス時に読み込み、Vueフォームをmount。</td>
+      <td class="ok">OK</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>不要CSS/JSの初期削減</td>
+      <td>初期CSSは <code>destyle.css</code>、<code>base.css</code>、<code>style.css</code> のみに整理。予約用CSSとスライダー/予約JSは後読み。</td>
+      <td class="ok">OK</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>フォント読み込み整理</td>
+      <td>Google Fonts を preload-onload + noscript fallback に変更。ローカルCSS内の追加 <code>@import</code> は削除。</td>
+      <td class="ok">OK</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Lighthouse summary</h2>
+<pre>{
+  "beforeSpeedWork": {
+    "previewNoindex": {"performance": 54, "accessibility": 92, "best-practices": 96, "seo": 66},
+    "productionLikeNoindexRemoved": {"performance": 55, "accessibility": 92, "best-practices": 96, "seo": 100}
   },
-  "productionLikeNoindexRemoved": {
-    "performance": 55,
-    "accessibility": 92,
-    "best-practices": 96,
+  "afterSpeedWorkPreviewNoindex": {
+    "performance": 98,
+    "accessibility": 95,
+    "best-practices": 100,
+    "seo": 66,
+    "metrics": {
+      "first-contentful-paint": "1.8 s",
+      "largest-contentful-paint": "2.1 s",
+      "speed-index": "1.8 s",
+      "total-blocking-time": "0 ms",
+      "cumulative-layout-shift": "0",
+      "interactive": "2.1 s",
+      "total-byte-weight": "2,468 KiB"
+    }
+  },
+  "afterSpeedWorkProductionLikeNoindexRemoved": {
+    "performance": 98,
+    "accessibility": 95,
+    "best-practices": 100,
     "seo": 100
-  },
-  "notes": [
-    "GitHub Pages preview keeps robots noindex,nofollow for safety, so the committed preview SEO score is intentionally reduced.",
-    "A temporary local copy with only robots noindex removed scored SEO 100.",
-    "Remaining performance findings are mainly reservation libraries, remote fonts, and image payload; next production step is asset bundling and image optimization."
-  ]
-}</pre><h2>DOM集計</h2><pre>{
-  "metaDescription": true,
-  "canonical": true,
-  "main": true,
-  "jsonLd": true,
-  "imageCount": 78,
-  "imagesWithWidthHeight": 78,
-  "imagesWithLoading": 78,
-  "imagesWithDecoding": 78,
-  "imagesWithoutAlt": 0,
-  "blankTargets": 12,
-  "blankTargetsWithoutNoopener": 0,
-  "iframeTitle": true,
-  "eventHooks": true,
-  "noindex": true
-}</pre><p>注意: GitHub Pagesでは本番計測を送信しないため、広告CVの本番連携はフック実装までを証跡化しています。プレビュー安全のため <code>noindex,nofollow</code> を入れています。本番反映時は外してください。</p></html>
+  }
+}</pre>
+
+<h2>24施策チェック</h2>
+<table>
+  <thead><tr><th>#</th><th>施策</th><th>結果</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>meta description</td><td class="ok">OK</td></tr>
+    <tr><td>2</td><td>canonical</td><td class="ok">OK</td></tr>
+    <tr><td>3</td><td>semantic landmarks</td><td class="ok">OK</td></tr>
+    <tr><td>4</td><td>text equivalents for image headings</td><td class="ok">OK</td></tr>
+    <tr><td>5</td><td>FAQPage JSON-LD</td><td class="ok">OK</td></tr>
+    <tr><td>6</td><td>LocalBusiness/JewelryStore/Service JSON-LD</td><td class="ok">OK</td></tr>
+    <tr><td>7</td><td>image width/height</td><td class="ok">OK</td></tr>
+    <tr><td>8</td><td>image loading/decoding</td><td class="ok">OK</td></tr>
+    <tr><td>9</td><td>image alt attributes</td><td class="ok">OK</td></tr>
+    <tr><td>10</td><td>CTA accessible labels</td><td class="ok">OK</td></tr>
+    <tr><td>11</td><td>deferred scripts</td><td class="ok">OK</td></tr>
+    <tr><td>12</td><td>unused JS/CSS reduction groundwork</td><td class="ok">OK</td></tr>
+    <tr><td>13</td><td>minified production CDN where safe</td><td class="ok">OK</td></tr>
+    <tr><td>14</td><td>font preconnect</td><td class="ok">OK</td></tr>
+    <tr><td>15</td><td>hero preload/fetchpriority</td><td class="ok">OK</td></tr>
+    <tr><td>16</td><td>zoomable viewport</td><td class="ok">OK</td></tr>
+    <tr><td>17</td><td>iframe title</td><td class="ok">OK</td></tr>
+    <tr><td>18</td><td>noopener external links</td><td class="ok">OK</td></tr>
+    <tr><td>19</td><td>console error capture</td><td class="ok">OK</td></tr>
+    <tr><td>20</td><td>aria-live/status regions</td><td class="ok">OK</td></tr>
+    <tr><td>21</td><td>keyword/ad copy alignment in metadata/headings</td><td class="ok">OK</td></tr>
+    <tr><td>22</td><td>GTM/GA preview isolation</td><td class="ok">OK</td></tr>
+    <tr><td>23</td><td>conversion event hooks</td><td class="ok">OK</td></tr>
+    <tr><td>24</td><td>URL parameter safe preview proof</td><td class="ok">OK</td></tr>
+  </tbody>
+</table>
+
+<h2>DOM/実装集計</h2>
+<pre>{
+  "rawImageCount": 78,
+  "rawImagesWithWidthHeight": 78,
+  "rawImagesWithLoading": 78,
+  "rawImagesWithDecoding": 78,
+  "rawImagesWithoutAlt": 0,
+  "rawBlankTargets": 12,
+  "rawBlankTargetsWithoutNoopener": 0,
+  "initialLibraryScripts": 0,
+  "localHeroImage": true,
+  "localCriticalCss": true,
+  "lazyReservationMounted": true
+}</pre>
+<p>機械可読の詳細は <a href="improvement-evidence.json">improvement-evidence.json</a> を参照してください。</p>
+</body>
+</html>

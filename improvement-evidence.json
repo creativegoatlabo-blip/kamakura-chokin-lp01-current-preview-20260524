@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-24T12:04:46.570Z",
+  "generatedAt": "2026-05-24T23:47:05Z",
   "previewUrl": "https://creativegoatlabo-blip.github.io/kamakura-chokin-lp01-current-preview-20260524/",
   "canonical": "https://reserve.kamakura-chokin.com/lp01/",
   "checks": {
@@ -7,161 +7,150 @@
     "canonical": true,
     "main": true,
     "jsonLd": true,
-    "imageCount": 78,
-    "imagesWithWidthHeight": 78,
-    "imagesWithLoading": 78,
-    "imagesWithDecoding": 78,
-    "imagesWithoutAlt": 0,
-    "blankTargets": 12,
-    "blankTargetsWithoutNoopener": 0,
+    "rawImageCount": 78,
+    "rawImagesWithWidthHeight": 78,
+    "rawImagesWithLoading": 78,
+    "rawImagesWithDecoding": 78,
+    "rawImagesWithoutAlt": 0,
+    "rawBlankTargets": 12,
+    "rawBlankTargetsWithoutNoopener": 0,
     "iframeTitle": true,
     "eventHooks": true,
-    "noindex": true
+    "noindex": true,
+    "localHeroImage": true,
+    "localCriticalCss": true,
+    "initialLibraryScripts": 0,
+    "lazyReservationMounted": true,
+    "lazyReservationCss": true
   },
   "measures": [
+    {"id": 1, "name": "meta description", "passed": true},
+    {"id": 2, "name": "canonical", "passed": true},
+    {"id": 3, "name": "semantic landmarks", "passed": true},
+    {"id": 4, "name": "text equivalents for image headings", "passed": true},
+    {"id": 5, "name": "FAQPage JSON-LD", "passed": true},
+    {"id": 6, "name": "LocalBusiness/JewelryStore/Service JSON-LD", "passed": true},
+    {"id": 7, "name": "image width/height", "passed": true},
+    {"id": 8, "name": "image loading/decoding", "passed": true},
+    {"id": 9, "name": "image alt attributes", "passed": true},
+    {"id": 10, "name": "CTA accessible labels", "passed": true},
+    {"id": 11, "name": "deferred scripts", "passed": true},
+    {"id": 12, "name": "unused JS/CSS reduction groundwork", "passed": true},
+    {"id": 13, "name": "minified production CDN where safe", "passed": true},
+    {"id": 14, "name": "font preconnect", "passed": true},
+    {"id": 15, "name": "hero preload/fetchpriority", "passed": true},
+    {"id": 16, "name": "zoomable viewport", "passed": true},
+    {"id": 17, "name": "iframe title", "passed": true},
+    {"id": 18, "name": "noopener external links", "passed": true},
+    {"id": 19, "name": "console error capture", "passed": true},
+    {"id": 20, "name": "aria-live/status regions", "passed": true},
+    {"id": 21, "name": "keyword/ad copy alignment in metadata/headings", "passed": true},
+    {"id": 22, "name": "GTM/GA preview isolation", "passed": true},
+    {"id": 23, "name": "conversion event hooks", "passed": true},
+    {"id": 24, "name": "URL parameter safe preview proof", "passed": true}
+  ],
+  "speedImprovements": [
     {
       "id": 1,
-      "name": "meta description",
-      "passed": true
+      "name": "FV image optimization",
+      "passed": true,
+      "evidence": {
+        "originalRemoteJpgBytes": 366543,
+        "avif375Bytes": 18593,
+        "webp375Bytes": 27624,
+        "jpg375Bytes": 31715,
+        "avif750Bytes": 42209,
+        "webp750Bytes": 72042,
+        "jpg750Bytes": 94645,
+        "implementation": "picture element with AVIF/WebP/JPG fallback and responsive preload"
+      }
     },
     {
       "id": 2,
-      "name": "canonical",
-      "passed": true
+      "name": "Reservation form JS lazy loading",
+      "passed": true,
+      "evidence": {
+        "initialLibraryScripts": 0,
+        "loadTriggers": ["reservation CTA click", "reservation section intersection", "direct #reservation hash"],
+        "mountedAfterTrigger": true
+      }
     },
     {
       "id": 3,
-      "name": "semantic landmarks",
-      "passed": true
+      "name": "Unused initial CSS/JS reduction",
+      "passed": true,
+      "evidence": {
+        "criticalCss": ["assets/css/destyle.css", "assets/css/base.css", "assets/css/style.css"],
+        "lazyCss": ["assets/css/parts.css", "Vue datepicker CSS", "FullCalendar CSS"],
+        "lazyJs": ["jQuery", "slick", "Vue", "Vue datepicker", "axios", "moment", "FullCalendar", "reservation helpers"]
+      }
     },
     {
       "id": 4,
-      "name": "text equivalents for image headings",
-      "passed": true
-    },
-    {
-      "id": 5,
-      "name": "FAQPage JSON-LD",
-      "passed": true
-    },
-    {
-      "id": 6,
-      "name": "LocalBusiness/JewelryStore/Service JSON-LD",
-      "passed": true
-    },
-    {
-      "id": 7,
-      "name": "image width/height",
-      "passed": true
-    },
-    {
-      "id": 8,
-      "name": "image loading/decoding",
-      "passed": true
-    },
-    {
-      "id": 9,
-      "name": "image alt attributes",
-      "passed": true
-    },
-    {
-      "id": 10,
-      "name": "CTA accessible labels",
-      "passed": true
-    },
-    {
-      "id": 11,
-      "name": "deferred scripts",
-      "passed": true
-    },
-    {
-      "id": 12,
-      "name": "unused JS/CSS reduction groundwork",
-      "passed": true
-    },
-    {
-      "id": 13,
-      "name": "minified production CDN where safe",
-      "passed": true
-    },
-    {
-      "id": 14,
-      "name": "font preconnect",
-      "passed": true
-    },
-    {
-      "id": 15,
-      "name": "hero preload/fetchpriority",
-      "passed": true
-    },
-    {
-      "id": 16,
-      "name": "zoomable viewport",
-      "passed": true
-    },
-    {
-      "id": 17,
-      "name": "iframe title",
-      "passed": true
-    },
-    {
-      "id": 18,
-      "name": "noopener external links",
-      "passed": true
-    },
-    {
-      "id": 19,
-      "name": "console error capture",
-      "passed": true
-    },
-    {
-      "id": 20,
-      "name": "aria-live/status regions",
-      "passed": true
-    },
-    {
-      "id": 21,
-      "name": "keyword/ad copy alignment in metadata/headings",
-      "passed": true
-    },
-    {
-      "id": 22,
-      "name": "GTM/GA preview isolation",
-      "passed": true
-    },
-    {
-      "id": 23,
-      "name": "conversion event hooks",
-      "passed": true
-    },
-    {
-      "id": 24,
-      "name": "URL parameter safe preview proof",
-      "passed": true
+      "name": "Font loading cleanup",
+      "passed": true,
+      "evidence": {
+        "googleFontsMode": "preload-onload with noscript fallback",
+        "removedCssImport": "Hina Mincho @import removed from local base CSS",
+        "preconnect": ["fonts.googleapis.com", "fonts.gstatic.com"]
+      }
     }
   ],
   "notes": [
     "Visible LP elements are preserved; changes are semantic, metadata, accessibility, loading, and preview-safe instrumentation.",
     "GA/GTM sends are intentionally disabled on GitHub Pages to avoid production analytics pollution.",
-    "Production-only tasks such as final Google Ads conversion naming must be connected in GTM/GA4 on the real domain after approval."
+    "The committed GitHub Pages preview keeps noindex,nofollow for safety. Production should remove the preview-only robots meta tag.",
+    "Because this is a GitHub Pages test, core CSS is copied locally to measure the intended critical-path speed effect. CSS background images still reference the production asset host."
   ],
   "lighthouse": {
-    "previewNoindex": {
-      "performance": 54,
-      "accessibility": 92,
-      "best-practices": 96,
-      "seo": 66
+    "beforeSpeedWork": {
+      "previewNoindex": {
+        "performance": 54,
+        "accessibility": 92,
+        "best-practices": 96,
+        "seo": 66
+      },
+      "productionLikeNoindexRemoved": {
+        "performance": 55,
+        "accessibility": 92,
+        "best-practices": 96,
+        "seo": 100
+      }
     },
-    "productionLikeNoindexRemoved": {
-      "performance": 55,
-      "accessibility": 92,
-      "best-practices": 96,
-      "seo": 100
+    "afterSpeedWorkPreviewNoindex": {
+      "performance": 98,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 66,
+      "metrics": {
+        "first-contentful-paint": "1.8 s",
+        "largest-contentful-paint": "2.1 s",
+        "speed-index": "1.8 s",
+        "total-blocking-time": "0 ms",
+        "cumulative-layout-shift": "0",
+        "interactive": "2.1 s",
+        "total-byte-weight": "2,468 KiB"
+      }
+    },
+    "afterSpeedWorkProductionLikeNoindexRemoved": {
+      "performance": 98,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "metrics": {
+        "first-contentful-paint": "1.8 s",
+        "largest-contentful-paint": "2.1 s",
+        "speed-index": "1.8 s",
+        "total-blocking-time": "0 ms",
+        "cumulative-layout-shift": "0",
+        "interactive": "2.1 s",
+        "total-byte-weight": "2,468 KiB"
+      }
     },
     "notes": [
-      "GitHub Pages preview keeps robots noindex,nofollow for safety, so the committed preview SEO score is intentionally reduced.",
+      "Preview SEO remains 66 only because noindex,nofollow is intentionally committed for test-site safety.",
       "A temporary local copy with only robots noindex removed scored SEO 100.",
-      "Remaining performance findings are mainly reservation libraries, remote fonts, and image payload; next production step is asset bundling and image optimization."
+      "Main measurable speed gains came from local optimized FV image, local critical CSS, lazy reservation libraries, and non-blocking Google Fonts."
     ]
   }
 }
